@@ -6,8 +6,9 @@ Got the logger output location nailed down after Paula dug in Monday night.  Sin
 07-Nov-2015 13:01:34.440 INFO [http-apr-8080-exec-4] org.apache.tomcat.util.http.Parameters.processParameters Invalid chunk starting at byte [36] and ending at byte [42] with a value of [=Enter] ignored
  Note: further occurrences of Parameter errors will be logged at DEBUG level.
 ```
-Can get rid of this, if I give a name to my form auth, submit, but not sure I want/need this:
+Can get rid of this, if I give a name to my form auth, submit, OR remove name="" from input tag altogether:
 ```
+<!--input type="submit" value="Enter" / -->
 <!--input type="submit" name="submitLogin" value="Enter" / -->
 ```
 
