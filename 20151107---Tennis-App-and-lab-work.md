@@ -1,3 +1,4 @@
+Friday 20151106:
 Although custom tags work in my TennisApp, like the week labs.  I found that I needed to add taglib dependencies from Tomcat 8.0.28 in order for Intellij to resolve the path for jstl. This was red, 
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %> 
 Unless I added External libs from tomcat, for taglibs-standard... (4 of these added to TennisApp Ext Libs).
@@ -16,9 +17,11 @@ Startup web application flow is controlled initially in web.xml as follows:
 I've tried several approaches thus far to try and get user name saved from login.jsp and available to template_main_content.jsp:
 Approach 1. EL in the login.jsp:
 
+```
 <jsp:useBean id="User" class="com.TennisApp.java.entity.User" scope="session" >
     <jsp:setProperty name="User" property="*" />
 </jsp:useBean>
+```
 
 Approach 2. in Welcome.java servlet
         String  j_username  = String.valueOf(session.getAttribute("username"));  //session Attribute
@@ -28,6 +31,7 @@ Approach 2. in Welcome.java servlet
         logger.info("User Logged in is: " + j_username);
 
 Approach 3. in Welcome.java servlet
+```
         // try another approach, since no parameter seems to be available above
 //        Principal principal = request.getUserPrincipal(); // is null
 //        if (principal != null) {
@@ -35,12 +39,16 @@ Approach 3. in Welcome.java servlet
 //            request.setAttribute("parameterUserNameValue",username);
 //            System.out.println("User Logged in is: " + username);
 //        }
-
+```
 If any of the Servlet java works, it would load the bean:
+```
         // User bean to hold the user name logged in. Set bean here, or using EL in login.jsp??? ASK
         User user = new User();
         user.setName(j_username);
-
+```
 ... as of now, the user name remains, null
+```
 2015-11-07 13:01:24,762 1192 [http-apr-8080-exec-4] INFO  com.TennisApp.java.Welcome  - User Logged in is: null
+```
 
+Sunday 20151108:
