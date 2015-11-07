@@ -1,3 +1,25 @@
+
+Midweek 20151105: 
+Got the logger output location nailed down after Paula dug in Monday night.  Since this is running on tomcat app server, the files are routed there.  I put my TennisApp log files out in tomcat, rather than in Intellij project as non-web project logs. Lowered level to debug - to get this error resolved as well, parameter username from form might be unavailable.  
+
+```
+07-Nov-2015 13:01:34.440 INFO [http-apr-8080-exec-4] org.apache.tomcat.util.http.Parameters.processParameters Invalid chunk starting at byte [36] and ending at byte [42] with a value of [=Enter] ignored
+ Note: further occurrences of Parameter errors will be logged at DEBUG level.
+```
+Can get rid of this, if I give a name to my form auth, submit, but not sure I want/need this:
+```
+<!--input type="submit" name="submitLogin" value="Enter" / -->
+```
+
+```
+log4j.rootLogger=DEBUG, CONSOLE, FILE
+
+# FILE is set to be a FileAppender.
+log4j.appender.FILE=org.apache.log4j.FileAppender
+log4j.appender.FILE.File=${catalina.home}/logs/TennisAppLogs/TennisAppLog.out
+#log4j.appender.FILE.File=log.out
+```
+
 Friday 20151106:
 Although custom tags work in my TennisApp, like the week labs.  I found that I needed to add taglib dependencies from Tomcat 8.0.28 in order for Intellij to resolve the path for jstl. This was red, 
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %> 
@@ -49,6 +71,12 @@ If any of the Servlet java works, it would load the bean:
 ... as of now, the user name remains, null
 ```
 2015-11-07 13:01:24,762 1192 [http-apr-8080-exec-4] INFO  com.TennisApp.java.Welcome  - User Logged in is: null
+```
+
+I think I might need this atop each .jsp import into one to use taglibs as well, not sure:
+```
+    <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+    <%@ taglib prefix="mycustomtags" uri="/WEB-INF/tlds/custom.tld" %>
 ```
 
 Sunday 20151108:
