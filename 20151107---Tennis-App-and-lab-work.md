@@ -80,3 +80,6 @@ I think I might need this atop each .jsp import into one to use taglibs as well,
 ```
 
 Sunday 20151108:
+Since Hibernate homework labs are now done, I've got CRUD for an Employee in Sample db working.  Will try the same for the Tennis player, league after inserting base records via a script.  
+
+Have tables created: users, user_roles, player, league, league_assigment (app will insert), player_matches (app will insert).  
