@@ -84,3 +84,71 @@ Sunday 20151108:
 Since Hibernate homework labs are now done, I've got CRUD for an Employee in Sample db working.  Will try the same for the Tennis player, league after inserting base records via a script.  
 
 Have tables created: users, user_roles, player, league, league_assigment (app will insert), player_matches (app will insert).  
+
+Monday 20151109:
+Lessons learned today: 
+PlayerID was set to EmployeeId.  Although players listed in tests, they all showed 0.  Found in the Player bean!
+
+The complexity of PlayerSearchServlet controlling a PlayerSearch bean, are complex.
+The PlayerSearch.java bean is the one that sets the "found" and loads a player array. This subtle finding came out using the TestDaoMethods standalone, and the need to be sure case of searchTerm and Type match.  I added code to avoid this.
+```
+    public PlayerSearch searchForPlayer(PlayerSearch playerSearch){
+
+        logger.info("method searchForPlayer() in PlayerDao, with type: " + playerSearch.getSearchType());
+
+        if (playerSearch.getSearchType().toLowerCase().equals("id")) {
+            searchForPlayerID(playerSearch); // should return player
+        }  else
+        if (playerSearch.getSearchType().toLowerCase().equals("name")) {
+            searchForPlayerName(playerSearch);  // returns an array players from like match
+        }
+
+        return playerSearch;
+    }
+```
+In PlayerSearch.java, addFoundPlayer method must be called by the PlayerDao to add the found player
+since we are returning void, and using the middle object PlayerSearch to respond to invalid/valid searches.
+```
+   public void addFoundPlayer(Player player) {
+
+        logger.info("method PlayerSearch.addFoundPlayer(): " + player);
+        playersList.add(player);
+```
+must be set by the PlayerDao, returning void, so the array must be accessed in the PlayerSearch object:
+```
+    /**
+     *  Gets the playersList attribute of the PlayerSearch object
+     *
+     *@return The playersList value
+     */
+    public ArrayList<Player> getPlayersList() {
+        return playersList;
+    }
+```
+Also, removing array from ID search, unlike the Name search, instead return one Player. This might require code to change in PlayerSearchresults.jsp.  Ultimately, it winds up in the array via addFoundPlayer() in PlayerSearch.java.
+```
+    public void searchForPlayerID(PlayerSearch playerSearch) {
+        Session session = SessionFactoryProvider.getSessionFactory().openSession();
+        Player player = null;
+        int playerId =  Integer.parseInt(playerSearch.getSearchTerm());
+        try {
+            player = (Player)session.get(Player.class, playerId);
+            if (player != null) {
+                playerSearch.addFoundPlayer(player);
+                playerSearch.setPlayersFound(true);
+            } else {
+                playerSearch.setPlayersFound(false);
+            }
+        } catch (HibernateException e) {
+            e.printStackTrace();
+        } finally {
+            session.close();
+        }
+    }
+```
+
+
+
+Status:
+Player Search page. Created Hibernate test program for PlayerDao.  While methods in PlayerDao work standalone, I 
+still have errors finding classes used while in PlayerSearhServlet.
