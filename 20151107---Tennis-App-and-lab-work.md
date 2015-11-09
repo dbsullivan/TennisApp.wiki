@@ -163,4 +163,18 @@ still have errors finding classes used while in PlayerSearchServlet.
 09-Nov-2015 13:16:10.038 SEVERE [http-apr-8080-exec-8] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [PlayerSearchResults] in context with path [] threw exception [Servlet execution threw an exception] with root cause
  java.lang.ClassNotFoundException: org.hibernate.HibernateException
 ```
+Fixed above error:
+[Hibernate classes not found in Artifacts, but exist in project.](http://stackoverflow.com/questions/18188542/java-lang-classnotfoundexception-org-hibernate-hibernateexception)
+```
+Solution (using IntelliJ):
 
+1- open up project structure
+
+2- select Artifacts from the left side options
+
+3- from your war file in the OutputLayout tab browse to WEB-INF/lib
+
+4- add the library containing hibernateX.jar into the folder
+
+5- redeploy your project.
+```
