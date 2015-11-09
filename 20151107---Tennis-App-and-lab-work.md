@@ -80,6 +80,8 @@ I think I might need this atop each .jsp import into one to use taglibs as well,
     <%@ taglib prefix="mycustomtags" uri="/WEB-INF/tlds/custom.tld" %>
 ```
 
+SPENT WAY TOO MUCH TIME, ALMOST ALL OF SATURDAY EFFORTS, TRYING TO GET THE USER_NAME FROM EITHER THE PAGE, OR THE FORMS BASED AUTH,  STUCK ON THIS ONE.  FOR NOW, MIGHT REMOVE THE USER_NAME AND LEAVE THE CUSTOM TAG AM/PM.
+
 Sunday 20151108:
 Since Hibernate homework labs are now done, I've got CRUD for an Employee in Sample db working.  Will try the same for the Tennis player, league after inserting base records via a script.  
 
@@ -148,7 +150,14 @@ Also, removing array from ID search, unlike the Name search, instead return one 
 ```
 
 
-
+Monday 20151109
 Status:
+Might rework my homework SEE .git for EmployeeHibernate and EmployeeDAOExercise. Although done and working in my originals, Paula videos show better techniques using Prepared statements, and some other additional Hibernate.
+Maybe create new versions incorporating class video concepts:
+EmployeeHibernateBetter and EmployeeDAOExerciseBetter.
+
 Player Search page. Created Hibernate test program for PlayerDao.  While methods in PlayerDao work standalone, I 
 still have errors finding classes used while in PlayerSearhServlet.
+
+
+
