@@ -157,7 +157,7 @@ Maybe create new versions incorporating class video concepts:
 EmployeeHibernateBetter and EmployeeDAOExerciseBetter.
 
 Player Search page. Created Hibernate test program for PlayerDao.  While methods in PlayerDao work standalone, I 
-still have errors finding classes used while in PlayerSearhServlet.
+still have errors finding classes used while in PlayerSearchServlet.
 
 ```
 09-Nov-2015 13:16:10.038 SEVERE [http-apr-8080-exec-8] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [PlayerSearchResults] in context with path [] threw exception [Servlet execution threw an exception] with root cause
