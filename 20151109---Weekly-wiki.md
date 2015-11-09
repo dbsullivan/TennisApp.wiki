@@ -1,24 +1,30 @@
-Monday 20151109 -
+**Monday 20151109 -**
 MajorAccomplishment: Have Player Search working with hibernate. 
 ***
 This week, Need to read on Threads, 
 Although homework is done, rework Homework to include "better" solutions for Employee DAO/Hibernate "better".
+
 ***
 
-Next to do list: 
+**Next to do list:**
 * Backup tennis db using script, apply to VM, push code .git, put code on VM, Test it there for tonights demo.
 * Add JUNIT test for Search java code.
 * Add the Player Add functionality
 * Update: allow selection of a player or league when 1 chosen, to pre-fill the Add player/league .jsp for Update.
 * Add Leagues, Search Leagues... on to player assignment when these work. 
 * Make player assign to league.
+
 ***
- Second volunteer, presentation for BadgerBots day next weekend. Shell powerpoint
+
+**Second volunteer, presentation for BadgerBots day next weekend. Shell powerpoint**
 * What is BadgerBots - website here for folks w/kids
 * What is Tech used, links - video of training sample - graphic based.  Is there java behind this?
 * What I saw, learned.
+
 ***
 
-Oustanding Questions:
+**Oustanding Questions:**
 * How to get UserName during welcome.
 * How to Hibernate the query where insert player a into league x where player not in league x (subquery/exists?)
+
+***
