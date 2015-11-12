@@ -3,6 +3,8 @@ MajorAccomplishment: Have Player Search working with hibernate.
 ***
 **Wednesday 20151111 -** 
 Added League entity, search, and display. Presentations comments.
+Called / email to get VM license updated.  Applied key again for VM.
+Tried to build VM of DavePC.  Created after 2 attempts.  Display is tiny, but works if needed as VM alternate.
 ***
 This week, Need to read on Threads, 
 Although homework is done, rework Homework to include "better" solutions for Employee DAO/Hibernate "better".
