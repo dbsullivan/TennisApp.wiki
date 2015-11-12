@@ -1,6 +1,10 @@
 **Monday 20151109 -**
 MajorAccomplishment: Have Player Search working with hibernate. 
 ***
+** Wednesday 20151111 - 
+Added League entity, search, and display. Presentations comments.
+***
+***
 This week, Need to read on Threads, 
 Although homework is done, rework Homework to include "better" solutions for Employee DAO/Hibernate "better".
 
