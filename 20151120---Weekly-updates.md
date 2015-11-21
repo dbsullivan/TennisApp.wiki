@@ -13,3 +13,9 @@ Next tasks:
 * Create table and entry for LeagueAssignment.
 
 *  Search results page should be simpler display player/id, then list an Leagues assigned (after league Assignment table is built)
+### 2015/11/21
+
+
+Coded LeagueAdd page, servlet.  Not updating the database however.  Need to resolve this.
+
+Read Step-by-Step JavaScript to understand JQuery, and JQuery UI to add possible date-picker for the League Add page.  Would like to install the JQuery UI and use a datepicker.
