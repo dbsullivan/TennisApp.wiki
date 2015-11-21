@@ -17,7 +17,10 @@ Next tasks:
 
 
 Coded LeagueAdd page, servlet.  Not updating the database however.  Need to resolve this.
+
 Reason Hibernate isn't working, I need to add validation class for INT, DATE datatypes, since I have all String
-FORM data that will need to convert prior to db as the matching datatypes.  Try to write one validator.
+FORM data that will need to convert prior to db as the matching datatypes.  
+
+Try to write one validator.
 
 Read Step-by-Step JavaScript to understand JQuery, and JQuery UI to add possible date-picker for the League Add page.  Would like to install the JQuery UI and use a datepicker.
