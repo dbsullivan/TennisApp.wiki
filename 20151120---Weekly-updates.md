@@ -41,5 +41,13 @@ Singles: 8 players, = 4 courts calculated, 3 events for all to play each other o
 Doubles: haven't determined how/algorithm, 4 players on a court could play each other by rotating, but how
 to work out remaining algorithm for others.  Doubles will be difficult to implement in this initial version.
 
+### 2015/11/25
+
+Resolved the use of Git and Ruby to try external hosting for Week12 exercise at OpenShift, after issues with "rhc setup". Reinstalled Git, and early Ruby version... however all projects in Intellij will need a root set to this new Git location. 
+Also, noted that the cd tomcat was supposed to be a link to the git repo for the remote hosting - didn't get created the first time, so I had to get the link from the remote hosting page I created at OpenShift.
+This took way longer than it should have - hours rather than 30 min. 
+
+In order to do any JUNIT testing on form validation, I'm now refactoring code to pull edits out of the Servlet for Add, and passing the player object to a PlayerValidation.java class.  This is going to take some time, and might need to be done for League edits also, to allow JUNIT testing.
+
 
 
