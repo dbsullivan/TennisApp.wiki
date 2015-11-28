@@ -43,6 +43,8 @@ to work out remaining algorithm for others.  Doubles will be difficult to implem
 
 ### 2015/11/25
 
+Resolved my OpenShift "rhc setup" error by reinstalling Git (with recommended settings by OpenShift)  and using an early version of ruby 2.1.6.
+
 Resolved the use of Git and Ruby to try external hosting for Week12 exercise at OpenShift, after issues with "rhc setup". Reinstalled Git, and early Ruby version... however all projects in Intellij will need a root set to this new Git location. 
 Also, noted that the cd tomcat was supposed to be a link to the git repo for the remote hosting - didn't get created the first time, so I had to get the link from the remote hosting page I created at OpenShift.
 This took way longer than it should have - hours rather than 30 min. 
