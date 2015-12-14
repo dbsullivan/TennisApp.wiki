@@ -4,7 +4,9 @@ This week focused on getting the Player to League assignment functionality.  Thi
 Complex, but still going to use an intermediate object to "control" the search for League_Assignments, called LeagueAssignSearch.java.  I don't really need the hibernate entity <League_Assignment>, instead it will be a joined query using HQL from multiple tables.  Maybe even allow bi-directional choice from either Player_Maintenance, or League_Maintenance directions for a list of League_Assignments.  Also, tricky will be that a player must not be allowed to be assigned where they have an existing League_Assign currently, and the player slot must be derived using HQL to get at the min(player_slot) under the player_slot league limit. 
 
 More hibernate learning here. Lessons learned while trying to build out League_Assignment:
+
 1. HQL is object oriented, in the HQL query string we use the entity table and column names NOT the MySQL names!
+
 2. The return from the following HQL is working, but I will need to package the List results as an Object (12/14/2015)
 since the List will need to be passed to the EL in the PlayerToLeagueAssignment.jsp.  I currently get the error:
 
